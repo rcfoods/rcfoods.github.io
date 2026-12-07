@@ -3,9 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RC Foods | Authentic Flavors of Muthampet</title>
+  <title>RC Foods | Premium Chilli Masala &amp; Chilli Powder — Muthampet, Kouthala</title>
+  <meta name="description" content="RC Foods Muthampet, Kouthala Mandal, Dist. Komaram Bheem Asifabad. Pure Chilli Powder & Premium Chilli Masala (అన్ని రుచులూ కలిపిన కారం). Call/WhatsApp: 9553688931." />
+  <link rel="icon" type="image/jpeg" href="logo.jpeg" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
@@ -13,13 +15,15 @@
           fontFamily: {
             serif: ['"Playfair Display"', 'serif'],
             sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            telugu: ['"Noto Sans Telugu"', 'sans-serif'],
           },
           colors: {
             brand: {
-              dark: '#0f0c0a',
-              card: '#191410',
+              dark: '#0d0807',
+              card: '#180f0d',
+              surface: '#231512',
               gold: '#f59e0b',
-              spice: '#ea580c',
+              crimson: '#dc2626',
             }
           }
         }
@@ -27,378 +31,92 @@
     }
   </script>
 </head>
-<body class="bg-brand-dark text-stone-100 font-sans antialiased selection:bg-brand-gold selection:text-black">
+<body class="bg-brand-dark text-stone-100 font-sans antialiased selection:bg-amber-500 selection:text-black">
 
-  <!-- Top Promo Banner -->
-  <div class="bg-gradient-to-r from-amber-600 via-orange-600 to-amber-600 text-white text-center text-xs sm:text-sm py-2 px-4 font-semibold tracking-wide">
-    🎉 Freshly Cooked in Muthampet! Use Code <span class="bg-black/30 px-2 py-0.5 rounded font-mono">RCFOODS20</span> for 20% OFF on Orders Above ₹299
+  <!-- Top Announcement & Direct Phone Bar -->
+  <div class="bg-gradient-to-r from-red-700 via-amber-600 to-red-700 text-white text-center text-xs sm:text-sm py-2 px-4 font-semibold tracking-wide">
+    🌶️ "We Value Quality and Quantity" • Direct Orders &amp; Wholesale: <a href="tel:9553688931" class="underline font-extrabold">📞 9553688931</a>
   </div>
 
-  <!-- Navbar -->
-  <header class="sticky top-0 z-40 bg-brand-dark/90 backdrop-blur-md border-b border-stone-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2.5">
-        <span class="w-9 h-9 rounded-lg bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center font-serif font-extrabold text-black text-lg shadow-lg shadow-amber-500/20">RC</span>
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-brand-dark/95 backdrop-blur-md border-b border-stone-800/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="logo.jpeg" alt="RC Foods Logo" class="w-12 h-12 rounded-xl object-cover bg-white p-0.5 border-2 border-amber-500/80 shadow-lg shadow-amber-500/20" />
         <div>
-          <span class="font-serif font-bold text-xl tracking-tight text-white block leading-none">RC Foods</span>
-          <span class="text-[11px] text-amber-400 tracking-wider uppercase">Muthampet</span>
+          <span class="font-serif font-extrabold text-xl sm:text-2xl tracking-tight text-white block leading-none">RC FOODS</span>
+          <span class="text-[10px] sm:text-[11px] text-amber-400 font-semibold tracking-wider uppercase mt-1 block">We Value Quality and Quantity</span>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-300">
-        <a href="#specials" class="hover:text-amber-400 transition">Specials</a>
-        <a href="#menu" class="hover:text-amber-400 transition">Full Menu</a>
-        <a href="#location" class="hover:text-amber-400 transition">Location & Order</a>
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-stone-300">
+        <a href="#products" class="hover:text-amber-400 transition">Chilli Packs</a>
+        <a href="#ingredients" class="hover:text-amber-400 transition">Ingredients &amp; Purity</a>
+        <a href="#wholesale" class="hover:text-amber-400 transition">Wholesale Supply</a>
+        <a href="#contact" class="hover:text-amber-400 transition">Contact &amp; Location</a>
       </nav>
 
-      <button onclick="toggleCart()" class="relative bg-stone-800 hover:bg-stone-700 border border-stone-700 text-white px-4 py-2 rounded-full text-sm font-semibold flex items-center gap-2 transition">
-        <span>🛒 Cart</span>
-        <span id="cart-count" class="bg-amber-500 text-black text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
-      </button>
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <a href="tel:9553688931" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 px-3.5 py-2 rounded-full transition">
+          📞 9553688931
+        </a>
+        <button onclick="toggleCart()" class="relative bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-black px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 shadow-lg shadow-amber-500/20 transition">
+          <span>🛒 Cart</span>
+          <span id="cart-count" class="bg-black text-amber-400 text-xs font-extrabold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section class="relative overflow-hidden py-16 sm:py-24 px-4 sm:px-6 border-b border-stone-800/80">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(245,158,11,0.14),_transparent_55%)]"></div>
-    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center relative z-10">
-      <div>
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-semibold mb-5">
-          📍 Muthampet, Kouthala Mandal, Komaram Bheem Asifabad
+  <section class="relative overflow-hidden py-14 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8 border-b border-stone-800">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(220,38,38,0.18),_transparent_55%)]"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_rgba(245,158,11,0.14),_transparent_50%)]"></div>
+
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center relative z-10">
+      <div class="lg:col-span-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-semibold mb-5">
+          <span>📍</span>
+          <span>Muthampet, Kouthala Mandal, Dist. Komaram Bheem Asifabad</span>
         </div>
-        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
-          Authentic Taste, <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-500">Served Hot</span> in Muthampet.
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.12]">
+          Pure Red Chilli Powder &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-amber-400 to-orange-500">Premium Chilli Masala</span>.
         </h1>
-        <p class="mt-4 text-stone-400 text-base sm:text-lg leading-relaxed max-w-xl">
-          From aromatic Dum Biryani and spicy Telangana village curries to crispy evening snacks and fresh tiffins — prepared daily with pure ingredients at <strong>RC Foods</strong>.
+
+        <p class="mt-3 text-amber-400 font-telugu font-extrabold text-xl sm:text-2xl">
+          "అన్ని రుచులూ కలిపిన కారం"
         </p>
-        <div class="mt-8 flex flex-wrap gap-4">
-          <a href="#menu" class="bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-black font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-amber-500/20 transition">
-            Explore Menu
-          </a>
-          <a href="#location" class="bg-stone-900 hover:bg-stone-800 border border-stone-700 text-white font-semibold px-6 py-3.5 rounded-xl transition">
-            Visit Muthampet Kitchen
-          </a>
-        </div>
-        <div class="mt-8 grid grid-cols-3 gap-4 pt-6 border-t border-stone-800/80 max-w-md">
-          <div>
-            <p class="text-xl font-bold text-white">100%</p>
-            <p class="text-xs text-stone-400">Freshly Prepared</p>
-          </div>
-          <div>
-            <p class="text-xl font-bold text-amber-400">30 Min</p>
-            <p class="text-xs text-stone-400">Local Pickup/Delivery</p>
-          </div>
-          <div>
-            <p class="text-xl font-bold text-white">4.9 ★</p>
-            <p class="text-xs text-stone-400">Kouthala Favorite</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="relative">
-        <div class="rounded-2xl overflow-hidden border border-stone-800 shadow-2xl bg-brand-card">
-          <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=900&q=80" alt="RC Foods Special Biryani" class="w-full h-80 sm:h-96 object-cover" />
-          <div class="p-5 flex items-center justify-between bg-gradient-to-t from-black to-brand-card">
-            <div>
-              <span class="text-xs uppercase tracking-wider text-amber-400 font-semibold">Today's Signature</span>
-              <h3 class="font-serif text-xl font-bold text-white">RC Special Chicken Dum Biryani</h3>
-            </div>
-            <span class="text-xl font-extrabold text-amber-400">₹180</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Chef Specials -->
-  <section id="specials" class="py-16 px-4 sm:px-6 max-w-6xl mx-auto">
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
-      <div>
-        <span class="text-amber-400 text-xs font-bold uppercase tracking-widest">Must Try</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">RC Foods House Specials</h2>
-      </div>
-      <p class="text-stone-400 text-sm">Most ordered dishes across Muthampet & Kouthala</p>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <div class="bg-brand-card border border-stone-800 rounded-2xl overflow-hidden hover:border-amber-500/50 transition group">
-        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80" alt="Mutton Biryani" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300" />
-        <div class="p-5">
-          <div class="flex items-center justify-between">
-            <span class="text-xs px-2 py-0.5 rounded bg-red-500/20 text-red-400 font-semibold">Non-Veg</span>
-            <span class="font-bold text-amber-400 text-lg">₹260</span>
-          </div>
-          <h3 class="font-serif text-xl font-bold text-white mt-2">Royal Mutton Dum Biryani</h3>
-          <p class="text-stone-400 text-sm mt-1">Tender country mutton slow-cooked with saffron basmati rice & house spices.</p>
-          <button onclick="addToCart('Royal Mutton Dum Biryani', 260)" class="mt-4 w-full py-2.5 rounded-xl bg-stone-800 hover:bg-amber-500 hover:text-black font-semibold text-sm transition">+ Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="bg-brand-card border border-stone-800 rounded-2xl overflow-hidden hover:border-amber-500/50 transition group">
-        <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80" alt="Paneer Butter Masala" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300" />
-        <div class="p-5">
-          <div class="flex items-center justify-between">
-            <span class="text-xs px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 font-semibold">Pure Veg</span>
-            <span class="font-bold text-amber-400 text-lg">₹160</span>
-          </div>
-          <h3 class="font-serif text-xl font-bold text-white mt-2">Paneer Butter Masala</h3>
-          <p class="text-stone-400 text-sm mt-1">Soft malai paneer cubes simmered in rich creamy tomato & cashew gravy.</p>
-          <button onclick="addToCart('Paneer Butter Masala', 160)" class="mt-4 w-full py-2.5 rounded-xl bg-stone-800 hover:bg-amber-500 hover:text-black font-semibold text-sm transition">+ Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="bg-brand-card border border-stone-800 rounded-2xl overflow-hidden hover:border-amber-500/50 transition group">
-        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" alt="Telangana Chicken Fry" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300" />
-        <div class="p-5">
-          <div class="flex items-center justify-between">
-            <span class="text-xs px-2 py-0.5 rounded bg-red-500/20 text-red-400 font-semibold">Spicy</span>
-            <span class="font-bold text-amber-400 text-lg">₹190</span>
-          </div>
-          <h3 class="font-serif text-xl font-bold text-white mt-2">Telangana Kodi Vepudu</h3>
-          <p class="text-stone-400 text-sm mt-1">Fiery village-style roasted chicken tossed with curry leaves, garlic & black pepper.</p>
-          <button onclick="addToCart('Telangana Kodi Vepudu', 190)" class="mt-4 w-full py-2.5 rounded-xl bg-stone-800 hover:bg-amber-500 hover:text-black font-semibold text-sm transition">+ Add to Cart</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Menu -->
-  <section id="menu" class="py-16 px-4 sm:px-6 bg-stone-950/60 border-y border-stone-800/80">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto mb-10">
-        <span class="text-amber-400 text-xs font-bold uppercase tracking-widest">Fresh & Affordable</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">Our Complete Menu</h2>
-        <p class="text-stone-400 text-sm mt-2">Filter by category or search your favorite dish</p>
-      </div>
-
-      <!-- Filter & Search -->
-      <div class="flex flex-col sm:flex-row gap-4 justify-between items-center mb-8">
-        <div class="flex flex-wrap gap-2" id="category-filters">
-          <button onclick="filterMenu('all')" class="filter-btn active px-4 py-2 rounded-full text-xs font-bold bg-amber-500 text-black">All</button>
-          <button onclick="filterMenu('biryani')" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-stone-800 text-stone-300 hover:bg-stone-700">Biryani & Rice</button>
-          <button onclick="filterMenu('curries')" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-stone-800 text-stone-300 hover:bg-stone-700">Curries</button>
-          <button onclick="filterMenu('tiffins')" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-stone-800 text-stone-300 hover:bg-stone-700">Tiffins & Snacks</button>
-          <button onclick="filterMenu('beverages')" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-stone-800 text-stone-300 hover:bg-stone-700">Drinks</button>
-        </div>
-        <input type="text" id="search-input" onkeyup="renderMenu()" placeholder="Search dish..." class="w-full sm:w-64 bg-brand-card border border-stone-700 rounded-xl px-4 py-2 text-sm text-white focus:outline-none focus:border-amber-500" />
-      </div>
-
-      <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-    </div>
-  </section>
-
-  <!-- Location & Address Section -->
-  <section id="location" class="py-16 px-4 sm:px-6 max-w-6xl mx-auto">
-    <div class="bg-brand-card border border-stone-800 rounded-3xl p-6 sm:p-10 grid md:grid-cols-2 gap-8 items-center">
-      <div>
-        <span class="text-amber-400 text-xs font-bold uppercase tracking-widest">Visit Us</span>
-        <h2 class="font-serif text-3xl font-bold text-white mt-1">RC Foods — Muthampet</h2>
-        <p class="text-stone-400 text-sm mt-3 leading-relaxed">
-          Serving fresh meals, family packs, and party catering orders across Muthampet and nearby villages in Kouthala Mandal.
+        <p class="text-stone-400 text-xs uppercase tracking-widest font-bold mt-1">
+          We Value Quality and Quantity • 100% Pure Veg
         </p>
 
-        <div class="mt-6 space-y-4 text-sm">
-          <div class="flex items-start gap-3">
-            <span class="text-amber-400 text-lg">📍</span>
-            <div>
-              <p class="font-semibold text-white">Address</p>
-              <p class="text-stone-400">RC Foods, Main Road, Muthampet Village,<br>Kouthala Mandal, Dist. Komaram Bheem Asifabad,<br>Telangana - 504299</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="text-amber-400 text-lg">⏰</span>
-            <div>
-              <p class="font-semibold text-white">Opening Hours</p>
-              <p class="text-stone-400">Monday – Sunday: 7:00 AM to 10:30 PM</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="text-amber-400 text-lg">📞</span>
-            <div>
-              <p class="font-semibold text-white">Orders & Catering</p>
-              <p class="text-stone-400">chinnaram.official@gmail.com</p>
-            </div>
-          </div>
+        <p class="mt-4 text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+          Crafted in <strong>Muthampet, Kouthala Mandal</strong> using handpicked sun-dried red chillies. Choose between our <strong>100% Pure Chilli Powder</strong> for vibrant natural color &amp; heat, or our signature <strong>Premium Chilli Masala</strong> blended with jeera, coriander, methi, garlic, and ginger.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-3.5">
+          <a href="#products" class="bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-black font-extrabold px-6 py-4 rounded-xl shadow-xl shadow-amber-500/20 transition text-sm sm:text-base">
+            Order Karam Packs →
+          </a>
+          <a href="https://wa.me/919553688931?text=Hello%20RC%20Foods%20Muthampet!%20I%20want%20to%20order%20Chilli%20Powder%20/%20Premium%20Chilli%20Masala." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-4 rounded-xl transition text-sm sm:text-base flex items-center gap-2">
+            <span>💬 WhatsApp: 9553688931</span>
+          </a>
         </div>
-      </div>
 
-      <!-- Quick Table / Bulk Order Form -->
-      <div class="bg-brand-dark border border-stone-800 rounded-2xl p-6">
-        <h3 class="font-serif text-xl font-bold text-white mb-4">Book a Table / Party Order</h3>
-        <form onsubmit="submitBooking(event)" class="space-y-4">
-          <input type="text" required placeholder="Your Name" class="w-full bg-brand-card border border-stone-700 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500" />
-          <input type="tel" required placeholder="Mobile Number" class="w-full bg-brand-card border border-stone-700 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500" />
-          <div class="grid grid-cols-2 gap-3">
-            <select class="bg-brand-card border border-stone-700 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
-              <option>Dine-In Table</option>
-              <option>Takeaway Parcel</option>
-              <option>Family / Party Pack</option>
-            </select>
-            <input type="number" min="1" value="2" placeholder="Guests" class="bg-brand-card border border-stone-700 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500" />
-          </div>
-          <button type="submit" class="w-full bg-gradient-to-r from-amber-500 to-orange-600 text-black font-bold py-3 rounded-xl hover:opacity-95 transition">
-            Confirm Request
-          </button>
-          <p id="booking-msg" class="text-emerald-400 text-xs text-center hidden">✅ Request received! RC Foods Muthampet team will contact you shortly.</p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="border-t border-stone-800 py-8 px-4 text-center text-xs text-stone-500">
-    <p class="text-stone-300 font-semibold">RC Foods — Muthampet, Kouthala Mandal, Komaram Bheem Asifabad</p>
-    <p class="mt-1">© 2026 RC Foods. All Rights Reserved.</p>
-  </footer>
-
-  <!-- Cart Drawer -->
-  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
-    <div onclick="toggleCart()" class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-brand-card border-l border-stone-800 p-6 flex flex-col justify-between">
-      <div>
-        <div class="flex items-center justify-between pb-4 border-b border-stone-800">
-          <h3 class="font-serif text-xl font-bold text-white">Your Food Cart</h3>
-          <button onclick="toggleCart()" class="text-stone-400 hover:text-white text-xl">✕</button>
-        </div>
-        <div id="cart-items" class="mt-4 space-y-3 max-h-[55vh] overflow-y-auto"></div>
-      </div>
-
-      <div class="pt-4 border-t border-stone-800">
-        <div class="flex justify-between text-sm text-stone-400 mb-1">
-          <span>Subtotal</span>
-          <span id="cart-subtotal">₹0</span>
-        </div>
-        <div class="flex justify-between text-base font-bold text-white mb-4">
-          <span>Total Payable</span>
-          <span id="cart-total" class="text-amber-400">₹0</span>
-        </div>
-        <button onclick="placeOrder()" class="w-full bg-amber-500 hover:bg-amber-400 text-black font-bold py-3 rounded-xl transition">
-          Place Order (Cash / UPI on Delivery)
-        </button>
-        <p id="order-success" class="text-emerald-400 text-xs text-center mt-2 hidden">🎉 Order Confirmed! Your food is being prepared at RC Foods Muthampet.</p>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    const menuItems = [
-      { name: "RC Special Chicken Dum Biryani", category: "biryani", price: 180, veg: false, desc: "Fragrant basmati rice layered with marinated chicken & spices." },
-      { name: "Royal Mutton Dum Biryani", category: "biryani", price: 260, veg: false, desc: "Slow-cooked tender mutton biryani served with mirchi ka salan & raita." },
-      { name: "Veg Paneer Dum Biryani", category: "biryani", price: 150, veg: true, desc: "Aromatic saffron rice cooked with spiced paneer & fresh herbs." },
-      { name: "Egg Biryani", category: "biryani", price: 130, veg: false, desc: "Masala roasted boiled eggs served over spiced biryani rice." },
-      { name: "Telangana Kodi Vepudu", category: "curries", price: 190, veg: false, desc: "Spicy village-style chicken fry with curry leaves & roasted masala." },
-      { name: "Paneer Butter Masala", category: "curries", price: 160, veg: true, desc: "Creamy tomato gravy with soft paneer cubes." },
-      { name: "Dal Tadka & Jeera Rice", category: "curries", price: 120, veg: true, desc: "Yellow lentils tempered with ghee, garlic & cumin." },
-      { name: "Masala Dosa (2 Pcs)", category: "tiffins", price: 70, veg: true, desc: "Crispy golden dosa with spiced potato masala, sambar & chutney." },
-      { name: "Idli Sambar (4 Pcs)", category: "tiffins", price: 50, veg: true, desc: "Steamed fluffy idlis served hot with coconut chutney & sambar." },
-      { name: "Chicken Pakoda", category: "tiffins", price: 120, veg: false, desc: "Crispy bite-sized spiced chicken fritters." },
-      { name: "Sweet Lassi / Buttermilk", category: "beverages", price: 40, veg: true, desc: "Chilled homemade curd drink." },
-      { name: "Irani Chai & Osmania Biscuit", category: "beverages", price: 30, veg: true, desc: "Strong dum tea brewed with creamy milk." }
-    ];
-
-    let currentCategory = 'all';
-    let cart = [];
-
-    function renderMenu() {
-      const search = document.getElementById('search-input').value.toLowerCase();
-      const grid = document.getElementById('menu-grid');
-      const filtered = menuItems.filter(item => {
-        const matchCat = currentCategory === 'all' || item.category === currentCategory;
-        const matchSearch = item.name.toLowerCase().includes(search) || item.desc.toLowerCase().includes(search);
-        return matchCat && matchSearch;
-      });
-
-      grid.innerHTML = filtered.map(item => `
-        <div class="bg-brand-card border border-stone-800 rounded-2xl p-5 flex flex-col justify-between hover:border-amber-500/40 transition">
+        <!-- Trust Highlights -->
+        <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-stone-800">
           <div>
-            <div class="flex items-center justify-between mb-2">
-              <span class="text-[11px] font-bold px-2 py-0.5 rounded ${item.veg ? 'bg-emerald-500/20 text-emerald-400' : 'bg-red-500/20 text-red-400'}">
-                ${item.veg ? '● VEG' : '▲ NON-VEG'}
-              </span>
-              <span class="font-extrabold text-amber-400">₹${item.price}</span>
-            </div>
-            <h3 class="font-serif text-lg font-bold text-white">${item.name}</h3>
-            <p class="text-stone-400 text-xs mt-1 leading-relaxed">${item.desc}</p>
+            <p class="text-xl font-extrabold text-white">100% Pure</p>
+            <p class="text-xs text-stone-400 mt-0.5">Zero Artificial Color</p>
           </div>
-          <button onclick="addToCart('${item.name}', ${item.price})" class="mt-4 w-full py-2 rounded-xl bg-stone-800 hover:bg-amber-500 hover:text-black text-xs font-bold transition">
-            + Add to Cart
-          </button>
-        </div>
-      `).join('');
-    }
-
-    function filterMenu(cat) {
-      currentCategory = cat;
-      document.querySelectorAll('.filter-btn').forEach(btn => {
-        btn.classList.remove('bg-amber-500', 'text-black');
-        btn.classList.add('bg-stone-800', 'text-stone-300');
-      });
-      event.target.classList.remove('bg-stone-800', 'text-stone-300');
-      event.target.classList.add('bg-amber-500', 'text-black');
-      renderMenu();
-    }
-
-    function addToCart(name, price) {
-      const existing = cart.find(i => i.name === name);
-      if (existing) existing.qty++;
-      else cart.push({ name, price, qty: 1 });
-      updateCartUI();
-    }
-
-    function updateCartUI() {
-      const count = cart.reduce((sum, i) => sum + i.qty, 0);
-      const subtotal = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
-      document.getElementById('cart-count').innerText = count;
-      document.getElementById('cart-subtotal').innerText = `₹${subtotal}`;
-      document.getElementById('cart-total').innerText = `₹${subtotal}`;
-
-      const container = document.getElementById('cart-items');
-      if (cart.length === 0) {
-        container.innerHTML = `<p class="text-stone-500 text-sm text-center py-8">Your cart is empty. Add tasty dishes from the menu!</p>`;
-      } else {
-        container.innerHTML = cart.map((item, idx) => `
-          <div class="flex items-center justify-between bg-brand-dark p-3 rounded-xl border border-stone-800">
-            <div>
-              <p class="text-sm font-semibold text-white">${item.name}</p>
-              <p class="text-xs text-amber-400">₹${item.price} × ${item.qty}</p>
-            </div>
-            <div class="flex items-center gap-2">
-              <button onclick="changeQty(${idx}, -1)" class="w-7 h-7 rounded bg-stone-800 text-white font-bold">-</button>
-              <span class="text-xs font-bold">${item.qty}</span>
-              <button onclick="changeQty(${idx}, 1)" class="w-7 h-7 rounded bg-stone-800 text-white font-bold">+</button>
-            </div>
+          <div>
+            <p class="text-xl font-extrabold text-amber-400">Sun-Dried</p>
+            <p class="text-xs text-stone-400 mt-0.5">Farm Red Chillies</p>
           </div>
-        `).join('');
-      }
-    }
-
-    function changeQty(idx, delta) {
-      cart[idx].qty += delta;
-      if (cart[idx].qty <= 0) cart.splice(idx, 1);
-      updateCartUI();
-    }
-
-    function toggleCart() {
-      document.getElementById('cart-drawer').classList.toggle('hidden');
-      document.getElementById('order-success').classList.add('hidden');
-    }
-
-    function placeOrder() {
-      if (cart.length === 0) return;
-      cart = [];
-      updateCartUI();
-      document.getElementById('order-success').classList.remove('hidden');
-    }
-
-    function submitBooking(e) {
-      e.preventDefault();
-      document.getElementById('booking-msg').classList.remove('hidden');
-      e.target.reset();
-    }
-
-    renderMenu();
-    updateCartUI();
-  </script>
-</body>
-</html>
+          <div>
+            <p class="text-xl font-extrabold text-white">Zip-Lock</p>
+            <p class="text-xs text-stone-400 mt-0.5">Aroma-Lock Pouches</p>
+          </div>
+          <div>
+            <p class="text-xl font-extrabold text-amber-400">100g–1kg</p>
